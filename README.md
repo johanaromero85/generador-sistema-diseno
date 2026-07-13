@@ -6,7 +6,7 @@ Pensada para freelance de diseño: genera sistemas coherentes en minutos en luga
 
 ## Uso
 
-Abrí **`generador-sistema-diseno.html`** con doble clic. No necesita servidor, ni instalación, ni conexión a internet — es un único archivo autocontenido (las fuentes Cal Sans e Inter y el logo van incrustados).
+Abrí **`index.html`** con doble clic. No necesita servidor, ni instalación, ni conexión a internet — es un único archivo autocontenido (las fuentes Cal Sans e Inter y el logo van incrustados).
 
 1. Subí el logo del cliente (se extrae su color dominante en el navegador, sin subirlo a ningún lado) o ingresá un color hex.
 2. Elegí industria y tipo de sitio.
@@ -28,7 +28,7 @@ Podés cambiar **densidad** (compacto/medio/generoso) y **unidad de salida** (re
 
 | Archivo | Qué es |
 |---|---|
-| `generador-sistema-diseno.html` | **La herramienta** — entregable final, autocontenido |
+| `index.html` | **La herramienta** — entregable final, autocontenido |
 | `contexto-proyecto-design-system-generator-resumen.md` | Decisiones y reglas del proyecto |
 | `roadmap-generador-sistema-de-diseño.md` | Roadmap de fases |
 | `spec-fase1.md` | Especificación de la Fase 1 (lo implementado) |
