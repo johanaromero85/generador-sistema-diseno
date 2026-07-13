@@ -1,0 +1,10 @@
+# Bundle de diseño extraído (derivado del .zip de handoff)
+design-handoff/
+
+# Metadatos de exportación de Word
+proyecto-design-system-generator-resumen_archivos/
+
+# Temporales del sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
